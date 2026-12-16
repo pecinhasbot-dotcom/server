@@ -7,8 +7,8 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
-const API_KEY = 'atenaspay_live_06df42b37edf6cbbde62d21749c2eb353f37ded7d19e0b0f8043670559b048e4';
-const API_URL = 'https://api.atenaspay.com/v1'; // Verifique a URL exata na documentação da Atenas
+const API_KEY = 'atenaspay_live_b86242e7d0e772a4c2e1e33c2913c4d6923305c418bf5c3e4e0128839d83c1ad';
+const API_URL = 'https://pecinhasskazz.com.br/'; // Verifique a URL exata na documentação da Atenas
 
 app.post('/create-pix', async (req, res) => {
     try {
